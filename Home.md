@@ -1,1 +1,8 @@
-Welcome to the fibonacci_grid wiki!
+Fibonacci Grid
+
+version1 file (v1.py) contains a script to uniformly distribute N points on a spherical surface.
+
+Note that uniform distribution simply means symmetric random distribution without any north or south poles.
+This is useful for numerical integration on a spherical surface.
+
+Enjoy!
